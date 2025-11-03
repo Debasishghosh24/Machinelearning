@@ -5,8 +5,8 @@ class LinearRegression:
     def __init__ (self, learning_rate = 0.01, n_iteration = 1000):
         self.learning_rate = learning_rate
         self.n_iterations = n_iteration
-        self.weights = 0.03
-        self.bias = 4
+        self.weights = None
+        self.bias = None
         self.cost_history = [] # empty list to track costever time
 
     
@@ -30,7 +30,7 @@ class LinearRegression:
     def fit(self, X, y):
         m, n = X.shape     # m = number of samples, n = number of features
         self.weights = np.zeros(n)  # initialize weight vector of length n to zeros.  
-        self.bias = 0
+        self.bias = 1
 
         print("=" * 70)
         print("TRAINING LINEAR REGRESSION")
